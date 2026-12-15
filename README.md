@@ -6,29 +6,6 @@ Dar Yasmine presents a contemporary Tunisian villa in real-time 3D. Visitors can
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Project Objectives](#project-objectives)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [UI/UX Design](#uiux-design)
-- [Project Architecture](#project-architecture)
-- [Installation](#installation)
-- [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
-- [Configuration](#configuration)
-- [Screenshots & Preview](#screenshots--preview)
-- [Video Presentation](#video-presentation)
-- [Performance & Optimization](#performance--optimization)
-- [Responsive Design](#responsive-design)
-- [Security](#security)
-- [Future Improvements](#future-improvements)
-- [Author](#author)
-- [License](#license)
-
----
-
 ## Overview
 
 Dar Yasmine is a single-page web experience that showcases a fictional clifftop villa above the Gulf of Tunis. The architecture combines Mediterranean and traditional Tunisian elements:
@@ -297,19 +274,13 @@ For example, to add a palette, append an entry to `PALETTES`:
 
 ## Screenshots & Preview
 
-The repository does not include screenshots yet. To preview the project, run it locally (see [Getting Started](#getting-started)).
-
-To add screenshots, place them in a folder such as `docs/screenshots/` and reference them here:
-
-```markdown
-![Hero — golden hour](docs/screenshots/hero.png)
-```
+Screenshots have not been added to this repository yet. To preview the project, run it locally as described in [Getting Started](#getting-started).
 
 ---
 
 ## Video Presentation
 
-The repository does not include a video presentation yet. If one is recorded, add its link or an embedded thumbnail in this section.
+No video presentation is currently available for this project.
 
 ---
 
@@ -369,14 +340,14 @@ npm audit
 - Add WebXR support for viewing in VR headsets.
 - Add screenshots and a video walkthrough to this README.
 
----
-
 ## Author
 
-**Dhia Saied**
+**Dhia Eddine Saied** - Full Stack Developer and UI/UX Designer
 
----
+- GitHub: [@dhiasaied](https://github.com/dhiasaied)
+- LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
+- TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
 
 ## License
 
-This repository does not include a license file yet. Until one is added, all rights are reserved by the author. To allow reuse, add a `LICENSE` file (for example MIT) and update this section.
+© Dhia Eddine Saied — All Rights Reserved.
